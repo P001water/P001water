@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-技术诚可贵，创意价更高
 
 <!--
 **P001water/P001water** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
